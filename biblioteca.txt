@@ -1,0 +1,25 @@
+[
+    {
+        "tipo": "Digital",
+        "titulo": "Clean Code",
+        "autor": "Robert C. Martin",
+        "anio": "2008",
+        "estado": "Disponible",
+        "formato": "PDF"
+    },
+    {
+        "tipo": "Digital",
+        "titulo": "Python para principiantes",
+        "autor": "Programming Languages Academy",
+        "anio": "2020",
+        "estado": "Disponible",
+        "formato": "PDF"
+    },
+    {
+        "tipo": "Fisico",
+        "titulo": "Curso de desarrollo web: HTML, CSS y JavaScript",
+        "autor": "Mario Rubiales",
+        "anio": "2021",
+        "estado": "Prestado"
+    }
+]
