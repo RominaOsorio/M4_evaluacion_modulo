@@ -38,7 +38,7 @@ class LibroDigital(Libro):
                 f"Formato inválido. Solo se permite: {', '.join(self.FORMATOS_VALIDOS)}"
             )
         super().__init__(titulo, autor, anio, estado)
-        self.formato = formato.upper()  # guardamos en mayúsculas por consistencia
+        self.formato = formato.upper()
 
     def to_dict(self):
         data = super().to_dict()
